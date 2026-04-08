@@ -191,5 +191,10 @@ Consider, for example, concepts of labour, bias, LLM proliferation, moderating c
 
 
 ```
-Your thoughts...
+One of the central ethical issues is labour invisibility involved in developing, mainitaining, and using the systems. Systems that appear seamless to end users frequently depend on underpaid, precarious, or emotionally taxing work such as data labeling, filtering, and content moderation. When this labour is hidden, the public can misunderstand what AI systems are actually built on, and companies can distance themselves from the social costs of producing those systems.
+
+A second issue is bias. Neural networks and other large-scale models learn from data generated, labeled, filtered, and organized by people. That means human assumptions, prejudices, and uneven social structures can be embedded directly into the systems. Bias is not only a mathematical problem; it is also a social one. Decisions about what data gets collected, who labels it, how categories are defined, and what outputs are considered acceptable all shape the behaviour of the final model. If those judgments are made within unequal labour structures or without accountability, the resulting systems can reproduce discrimination at scale.
+
+The article also raises concerns about potentially harmful and/or disturbing content that needs to be reviewed for developing AI. A great deal of AI safety work depends on humans reviewing violent, hateful, sexual, or otherwise disturbing material. That creates ethical questions about worker's protection, compensation, mental health support, and informed consent. It is easy for companies to promote the benefits of LLMs and generative systems while externalizing the psychological burden of maintaining them onto poorly protected workers.
+
 ```
